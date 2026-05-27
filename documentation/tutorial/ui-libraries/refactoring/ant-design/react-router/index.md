@@ -434,7 +434,7 @@ List of available field components:
 - [`<EmailField />`](/core/docs/ui-integrations/ant-design/components/fields/email-field), displays an email with a mailto anchor.
 - [`<FileField />`](/core/docs/ui-integrations/ant-design/components/fields/file-field), displays a download anchor for file.
 - [`<ImageField />`](/core/docs/ui-integrations/ant-design/components/fields/image-field), displays an image with Ant Design's `<Image />` component.
-- [`<MarkdownField />`](/core/docs/ui-integrations/ant-design/components/fields/markdown-field), displays a GitHub flavored markdown with `react-makrdown` library.
+- [`<MarkdownField />`](/core/docs/ui-integrations/ant-design/components/fields/markdown-field), displays a GitHub flavored markdown with `react-markdown` library.
 - [`<NumberField />`](/core/docs/ui-integrations/ant-design/components/fields/number-field), displays a number with localized and customizable formatting.
 - [`<TagField />`](/core/docs/ui-integrations/ant-design/components/fields/tag-field), displays the value with Ant Design's `<Tag />` component.
 - [`<TextField />`](/core/docs/ui-integrations/ant-design/components/fields/text-field), displays the value with Ant Design's `<Typography.Text />` component.
