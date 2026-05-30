@@ -513,7 +513,7 @@ List of available field components:
 - [`<DateField />`](/core/docs/ui-integrations/material-ui/components/fields/date-field), displays a date with customizable formatting.
 - [`<EmailField />`](/core/docs/ui-integrations/material-ui/components/fields/email-field), displays an email with a mailto anchor.
 - [`<FileField />`](/core/docs/ui-integrations/material-ui/components/fields/file-field), displays a download anchor for file.
-- [`<MarkdownField />`](/core/docs/ui-integrations/material-ui/components/fields/markdown-field), displays a GitHub flavored markdown with `react-makrdown` library.
+- [`<MarkdownField />`](/core/docs/ui-integrations/material-ui/components/fields/markdown-field), displays a GitHub flavored markdown with `react-markdown` library.
 - [`<NumberField />`](/core/docs/ui-integrations/material-ui/components/fields/number-field), displays a number with localized and customizable formatting.
 - [`<TagField />`](/core/docs/ui-integrations/material-ui/components/fields/tag-field), displays the value with Material UI's `<Chip />` component.
 - [`<TextField />`](/core/docs/ui-integrations/material-ui/components/fields/text-field), displays the value with Material UI's `<Typography />` component.
